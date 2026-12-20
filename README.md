@@ -1,6 +1,6 @@
 [![Het Shah, competitive programmer and full-stack developer, holding the Decode SIH Render-track award](assets/het-shah.jpg)](assets/album/decode-award.jpg)
 
-I'm **Het Shah**, 20, from Surat, Gujarat. I study at Siddaganga Institute of Technology (SIT) in Tumakuru, where I have a **9.62 CGPA**.
+I'm **Het Shah**, 20, from Surat, Gujarat. I study at Siddaganga Institute of Technology (SIT) in Tumakuru.
 
 I love competitive programming, data structures and algorithms, and contributing to open source. I've won **more than 10 DSA events** and **two hackathons**, and made **5+ open-source contributions**. I'm learning generative AI and want to explore it in more depth.
 
