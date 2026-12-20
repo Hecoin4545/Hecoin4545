@@ -1,137 +1,74 @@
-<p align="center" font-size="100px">I'm Het Shah</p>
-<p align="center"><a href="https://x.com/shahhet78200197"><img src="https://img.shields.io/badge/twitter-4D4577?style=for-the-badge&logoColor=F2F2F2&logo=twitter"/></a>
-<a href="https://www.linkedin.com/in/het-shah-8a18b5242/"><img src="https://img.shields.io/badge/linkedin-4D4577?style=for-the-badge&logoColor=F2F2F2&logo=linkedin"/></a>
-<a href="https://www.instagram.com/hecoin45/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&style=for-the-badge&logoColor=F2F2F2"/></a>
-<img src="https://komarev.com/ghpvc/?username=hecoin4545&label=Profile%20views&color=770677&style=for-the-badge&logo=star" alt="hecoin4545" style="padding-right:20px;" />
-<p align="center">👋 Heyyy! I'm Het Shah, a Indian programmer.</p>
+[![Het Shah, competitive programmer and full-stack developer, holding the Decode SIH Render-track award](assets/het-shah.jpg)](assets/album/decode-award.jpg)
 
-## **About me:**
+I'm **Het**, a computer science student at Siddaganga Institute of Technology in Tumakuru. I solve contest problems in C++ and build web apps with React and Node.js. I built DSA Paglus so friends can follow each other's practice and compete together.
 
-* Het Shah , 19 years
-* Full Stack programmer
-* Currently studying DSA
-* 3 Years, 9 Months and 29 Days since I started programming
+At college, I've competed with Team Bug Makers and helped juniors get started with data structures and algorithms. In open source, my work ranges from the feedback a new omegaUp user sees when choosing a password to the tests behind Kestra's drag-and-drop UI.
 
-## **Skills wall:**
+[LinkedIn](https://www.linkedin.com/in/het-shah-8a18b5242/) · [Instagram](https://www.instagram.com/hecoin45/) · [Email](mailto:hets8949@gmail.com) · [X](https://x.com/shahhet78200197) · [Codolio](https://codolio.com/profile/Hetshah45)
 
-<p align="left"><img src="https://img.shields.io/badge/javascript-F73C7B?logo=javascript&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/react-F73C7B?logo=react&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/html5-4D4577?logo=html5&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/github%20pages-393359?logo=github&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/markdown-393359?logo=markdown&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/npm-4D4577?logo=npm&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/tailwindcss-F73C7B?logo=tailwindcss&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/css3-F73C7B?logo=css3&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/python-F73C7B?logo=python&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/express.js-393359?logo=express&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/figma-393359?logo=figma&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/github%20actions-F73C7B?logo=github%20actions&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/photoshop-4D4577?logo=adobe-photoshop&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/git-F73C7B?logo=git&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/bootstrap-393359?logo=bootstrap&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/github-4D4577?logo=github&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/visual%20studio%20code-4D4577?logo=visual%20studio%20code&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/node.js-F73C7B?logo=node.js&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/mongodb-393359?logo=mongodb&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?logo=matplotlib&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/-scikit--learn-%23F7931E?logo=scikit-learn&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/Selenium-43B02A?logo=selenium&style=for-the-badge&logoColor=F2F2F2"/>
-<img src="https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&style=for-the-badge&logoColor=F2F2F2"/>
+## Awards & workshops
 
-## **You can find me on:**
+![From left to right, Code Conquerer, Team Bug Makers at Decode SIH, and the DSA workshop for juniors](assets/events.jpg)
 
-*Click to be redirected*
+| Event | Result | From the event |
+| --- | --- | --- |
+| **Decode SIH 2026** · 5 Sep 2026 | **Render track runner-up.** Team Bug Makers earned **$500 in Render credits**. | [Award](assets/album/decode-award.jpg) · [Team on stage](assets/album/decode-stage.jpg) |
+| **ORBIT Agentic Hyperthon** · 13 Apr 2026 | **2nd place** with Bug Makers for *Agentic AI Email Replier*. | [Project announcement](assets/album/orbit.jpg) · [Project repository](https://github.com/Hecoin4545/AiEmailReply) |
+| **Code-eve** · 15 Oct 2025 | **1st place** in the DSA contest for freshers. | [Prize photo](assets/album/code-eve.jpg) |
+| **DSA contest** · 20 Nov | **1st place.** | [Certificate presentation](assets/album/november-award.jpg) |
+| **Browse 2026** · 7 Apr 2026 | **2nd place** in the college fest DSA contest. | [Certificates](assets/album/browse.jpg) |
+| **Binary Tales, Chronice ’26** · 22 Apr 2026 | **2nd place** at Siddaganga Institute of Technology. | [Certificates](assets/album/binary-tales.jpg) |
+| **Code Conquerer** · 14 Nov 2025 | **2nd place** in the DSA contest. | [Event photo](assets/album/code-conquerer.jpg) |
+| **DSA contest** · 23 Nov 2026 | **2nd place.** | [Certificate presentation](assets/album/november-second.jpg) |
 
-<p align="left"><a href="https://x.com/shahhet78200197"><img src="https://img.shields.io/badge/twitter-4D4577?style=for-the-badge&logoColor=F2F2F2&logo=twitter"/></a>
-<a href="https://www.linkedin.com/in/het-shah-8a18b5242/"><img src="https://img.shields.io/badge/linkedin-4D4577?style=for-the-badge&logoColor=F2F2F2&logo=linkedin"/></a>
-<a href="mailto:hets8949@gmail.com"><img src="https://img.shields.io/badge/email-4D4577?logo=gmail&style=for-the-badge&logoColor=F2F2F2"/></a>
-<a href="https://github.com/Hecoin4545"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&style=for-the-badge&logoColor=F2F2F2"/></a>
-<a href="https://www.instagram.com/hecoin45/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&style=for-the-badge&logoColor=F2F2F2"/></a>
-<a href="https://leetcode.com/u/Hecoin4545/"><img src="https://img.shields.io/badge/LeetCode-000000?logo=LeetCode&style=for-the-badge&logoColor=F2F2F2"/></a>
+On **24 October 2026**, I helped run a coding workshop for juniors at SIT. We shared the DSA resources and practice platforms we use ourselves. Reaching **Pupil** on Codeforces was another personal milestone. [Workshop](assets/album/workshop.jpg) · [Classroom](assets/album/workshop-room.jpg) · [Pupil milestone](assets/album/pupil.jpg)
 
+## Contest record
 
-<hr>
+<!-- stats:start -->
 
+| Platform | Current | Peak | Rated contests | Profile highlights |
+| --- | ---: | ---: | ---: | --- |
+| [LeetCode](https://leetcode.com/u/Hecoin4545/) | **1,688** | 1,688 | 16 | 385 solved · top 15.21% |
+| [Codeforces](https://codeforces.com/profile/Het_shah45) | **1,234** | 1,263 | 32 | 440 solved · Pupil |
+| [CodeChef](https://www.codechef.com/users/hets8949) | **1,451** | 1,488 | 19 | 136 solved · 2★ · DSA rating 1461 |
+| [AtCoder](https://atcoder.jp/users/Het_shah45) | **118** | 118 | 4 | 19 solved in the calendar window |
 
-<h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
-<p align="center">
-  <a href="https://github.com/hecoin4545/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=hecoin4545&row=2&column=6&margin-w=20&margin-h=20" alt="GitHub Trophies">
-  </a>
-</p>
-<br />
+Snapshot retrieved 20 Dec 2026. CodeChef figures come from the latest public Codolio sync.
 
-### Open Source Contributions
-[![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+<!-- stats:end -->
 
+![Contest rating histories for LeetCode, Codeforces, CodeChef and AtCoder. The table above lists current and peak ratings.](assets/ratings.png)
 
-<!--Github stats Table--> 
-<h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
+**HackerRank** · Three stars in Python and basic skills certificates in Python, CSS, and Problem Solving. [HackerRank profile](https://www.hackerrank.com/profile/Hets8949)
 
-<table width="100%">
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/hecoin4545">
-          <img align="center" src="https://github-readme-stats.vercel.app/api?username=hecoin4545&count_private=true&show_icons=true&theme=nightowl" alt="GitHub Stats" />
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/hecoin4545">
-          <img align="center" src="https://streak-stats.demolab.com?user=hecoin4545&theme=nightowl" alt="Streak Stats" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-<br />
+**Platform badges** · LeetCode's 50 Days and 100 Days badges for 2026, plus Introduction to Pandas. CodeChef's bronze Contest Contender and Problem Solver badges. [Codolio badge collection](https://codolio.com/profile/Hetshah45)
 
+## Open source
 
+| Project | Merged work |
+| --- | --- |
+| **omegaUp** | Added password-confirmation feedback to the [registration form](https://github.com/omegaup/omegaup/pull/10696) and [reset form](https://github.com/omegaup/omegaup/pull/10626). Updated the [local development guides](https://github.com/omegaup/omegaup/pull/10708) to match the pnpm quick start. |
+| **Kestra** | Replaced explicit `any` types in [execution UI components](https://github.com/kestra-io/kestra/pull/20419) and added [unit tests for drag and drop](https://github.com/kestra-io/kestra/pull/21143). |
+| **SkillsSphere-AI** | Added the [navigation bar to sign-in and sign-up](https://github.com/swayam03275/SkillsSphere-AI/pull/322) and a [visual confirmation for matching passwords](https://github.com/swayam03275/SkillsSphere-AI/pull/325). |
 
-<!--Dynamic Quote card updated everyday at 12 PM--> 
-<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
+[Browse my merged pull requests on other projects →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AHecoin4545+-user%3AHecoin4545&type=pullrequests)
 
+## Projects
 
+| Repository | What I built |
+| --- | --- |
+| [**Agentic AI Email Replier**](https://github.com/Hecoin4545/AiEmailReply) | An n8n workflow that reads and summarizes Gmail messages, drafts replies, and connects to Telegram. |
+| [**DSA Paglus**](https://github.com/Hecoin4545/dsaPaglus) | A web app for friends to track DSA and competitive programming progress together. |
+| [**Travelling Index**](https://github.com/Hecoin4545/Travelling-Index-frontend) | A social site where travellers can share their experiences. |
+| [**URL Shortener**](https://github.com/Hecoin4545/urlShortner) | A backend that creates short links and redirects visitors to the original URL. |
 
+**My toolkit** · C++ for contests · JavaScript, React, Node.js, Express and MongoDB for web apps · Python, pandas and Matplotlib for data work.
 
+## Activity heatmaps
 
+Each square is one day over the past 365 days. Weeks run left to right, with Monday at the top. The first five calendars count submissions, and the last counts GitHub contributions. From dark to light, the daily totals are **0**, **1–2**, **3–5**, **6–9**, and **10+**.
 
+![One-year heatmaps for combined judge activity, LeetCode, Codeforces, CodeChef, AtCoder, and GitHub](assets/activity.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!--STARTS_HERE_QUOTE_CARD-->
-<p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Dan%20Millman&quote=The%20secret%20of%20change%20is%20to%20focus%20all%20your%20energy%20not%20on%20fighting%20the%20old%2C%20but%20on%20building%20the%20new.&theme=dark&bg_color=011627&author_color=ffeb95">
-</p>
-<!--ENDS_HERE_QUOTE_CARD-->
-
-
-
-
-
+HackerRank is represented by its badges and certificates above because its public profile data here has no dated submission calendar. [Codolio overview](https://codolio.com/profile/Hetshah45) · [GitHub activity](https://github.com/Hecoin4545?tab=overview)
