@@ -1,8 +1,8 @@
 [![Het Shah, competitive programmer and full-stack developer, holding the Decode SIH Render-track award](assets/het-shah.jpg)](assets/album/decode-award.jpg)
 
-I'm **Het**, a computer science student at Siddaganga Institute of Technology in Tumakuru. I solve contest problems in C++ and build web apps with React and Node.js. I built DSA Paglus so friends can follow each other's practice and compete together.
+I'm **Het Shah**, 20, from Surat, Gujarat. I study at Siddaganga Institute of Technology (SIT) in Tumakuru, where I have a **9.62 CGPA**.
 
-At college, I've competed with Team Bug Makers and helped juniors get started with data structures and algorithms. In open source, my work ranges from the feedback a new omegaUp user sees when choosing a password to the tests behind Kestra's drag-and-drop UI.
+I love competitive programming, data structures and algorithms, and contributing to open source. I've won **more than 10 DSA events** and **two hackathons**, and made **5+ open-source contributions**. I'm learning generative AI and want to explore it in more depth.
 
 [LinkedIn](https://www.linkedin.com/in/het-shah-8a18b5242/) · [Instagram](https://www.instagram.com/hecoin45/) · [Email](mailto:hets8949@gmail.com) · [X](https://x.com/shahhet78200197) · [Codolio](https://codolio.com/profile/Hetshah45)
 
@@ -58,10 +58,9 @@ Snapshot retrieved 20 Dec 2026. CodeChef figures come from the latest public Cod
 
 | Repository | What I built |
 | --- | --- |
-| [**Agentic AI Email Replier**](https://github.com/Hecoin4545/AiEmailReply) | An n8n workflow that reads and summarizes Gmail messages, drafts replies, and connects to Telegram. |
-| [**DSA Paglus**](https://github.com/Hecoin4545/dsaPaglus) | A web app for friends to track DSA and competitive programming progress together. |
-| [**Travelling Index**](https://github.com/Hecoin4545/Travelling-Index-frontend) | A social site where travellers can share their experiences. |
-| [**URL Shortener**](https://github.com/Hecoin4545/urlShortner) | A backend that creates short links and redirects visitors to the original URL. |
+| [**Arcstep**](https://github.com/Hecoin4545/productive_frontend) | A productivity app that brings a calendar, to-do list, hackathon planner, and Pomodoro timer into one place. |
+| [**Drishti AI**](https://github.com/Hecoin4545/visual) | A voice-first AI assistant for blind and low-vision users. It remembers context so users can ask follow-up questions about what the camera sees. [Watch the demo](https://github.com/Hecoin4545/visual/blob/master/1000209368-compressed.mp4) |
+| [**3D Learning Game**](https://github.com/Hecoin4545/gameDev-hacks) | A 3D game that helps young children practise remembering, making decisions, and reasoning through maths problems. |
 
 **My toolkit** · C++ for contests · JavaScript, React, Node.js, Express and MongoDB for web apps · Python, pandas and Matplotlib for data work.
 
