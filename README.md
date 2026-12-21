@@ -34,7 +34,7 @@ On **24 October 2026**, I helped run a coding workshop for juniors at SIT. We sh
 | [CodeChef](https://www.codechef.com/users/hets8949) | **1,451** | 1,488 | 19 | 136 solved · 2★ · DSA rating 1461 |
 | [AtCoder](https://atcoder.jp/users/Het_shah45) | **118** | 118 | 4 | 19 solved in the calendar window |
 
-Snapshot retrieved 20 Dec 2026. CodeChef figures come from the latest public Codolio sync.
+Snapshot retrieved 21 Dec 2026. CodeChef figures come from the latest public Codolio sync.
 
 <!-- stats:end -->
 
